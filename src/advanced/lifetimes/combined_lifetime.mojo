@@ -16,20 +16,3 @@ def main() raises:
         "The second integer you give is", b, "at address", String(Pointer(to=b))
     )
     print("The smaller of the two integers is", c[], "at address", String(c))
-
-
-# fn main():
-#     var a: Int = 10
-#     var b: Int = 20
-#     var c: Pointer[Int]
-
-#     print("a =", a, "at address", String(Pointer(to=a)))
-#     print("b =", b, "at address", String(Pointer(to=b)))
-
-#     # c is pointing to the smaller of a and b
-#     if a < b:
-#         c = Pointer(to=a)
-#     else:
-#         c = Pointer(to=b)
-
-#     print("c[] =", c[], "at address", String(c))
