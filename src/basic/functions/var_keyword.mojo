@@ -30,7 +30,7 @@ def main() raises:
     changeit(x)
     print(
         String(
-            "Before function call: variable `x` is of the value {} and the"
+            "After function call:  variable `x` is of the value {} and the"
             " address {}"
         ).format(x, String(Pointer(to=x)))
     )

@@ -1,7 +1,7 @@
 # src/advanced/lifetimes/combined_lifetime_string.mojo
 def main() raises:
     var a: String = input("Type the first word `a`: ")
-    var b: String = input("Type the first word `b`: ")
+    var b: String = input("Type the second word `b`: ")
     var c: Pointer[String, origin = origin_of(a, b)]
 
     if a.byte_length() < b.byte_length():

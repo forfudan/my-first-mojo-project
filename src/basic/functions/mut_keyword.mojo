@@ -23,7 +23,7 @@ def main() raises:
     changeit(x)
     print(
         String(
-            "Before change:    variable `x` is of the value {} and the"
+            "After change:     variable `x` is of the value {} and the"
             " address {}"
         ).format(x, String(Pointer(to=x)))
     )
