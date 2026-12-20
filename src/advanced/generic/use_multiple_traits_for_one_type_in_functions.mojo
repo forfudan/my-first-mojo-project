@@ -68,7 +68,7 @@ struct Human(Animal, Measurable):
 
 def who_says_what[T: Animal & Measurable](animal: T) raises:
     print(animal.get_name(), "says:", animal.speech())
-    print("The mysterious number of me is: ", animal.length())
+    print("The mysterious number of me is:", animal.length())
 
 
 def main() raises:
