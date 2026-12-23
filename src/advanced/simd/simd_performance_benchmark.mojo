@@ -1,5 +1,6 @@
 # src/advanced/simd/simd_performance_benchmark.mojo
 import std.benchmark
+from std.benchmark import keep
 
 
 def plain_iterations[iter: Int, a: SIMD[DType.float64, 8]]():
@@ -7,16 +8,14 @@ def plain_iterations[iter: Int, a: SIMD[DType.float64, 8]]():
     for _i in range(iter):
         for _j in range(8):
             result[_j] += a[_j]
-    print(result)
-    return
+    keep(result)
 
 
 def simd_operation[iter: Int, a: SIMD[DType.float64, 8]]():
     var result = SIMD[DType.float64, 8](0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)
     for _ in range(iter):
         result += a
-    print(result)
-    return
+    keep(result)
 
 
 def main() raises:
@@ -26,5 +25,6 @@ def main() raises:
     var report_plain_iter = std.benchmark.run(plain_iterations[iter, a])
     var report_simd_operation = std.benchmark.run(simd_operation[iter, a])
 
-    report_plain_iter.print_full()
-    report_simd_operation.print_full()
+    print("Plain iterations:", report_plain_iter.mean(), "seconds")
+    print("SIMD operation:  ", report_simd_operation.mean(), "seconds")
+    print("Speedup:", report_plain_iter.mean() / report_simd_operation.mean())

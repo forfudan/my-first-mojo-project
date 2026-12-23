@@ -12,6 +12,3 @@ def main():
     var result = add_lists(a, b)
     for i in result:
         print(i, end=", ")
-
-
-# Output: 6.0, 8.0, 10.0, 12.0,

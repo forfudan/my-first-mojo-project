@@ -20,7 +20,7 @@ def main():
 
     print()
 
-    # Use SMID operation
+    # Use SIMD operation
     t0 = perf_counter_ns()
     var result_simd = SIMD[DType.float64, 8](0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)
     for _ in range(number_of_iterations):

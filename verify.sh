@@ -88,6 +88,11 @@ EXPECT_FAIL=(
     "src/basic/variables/scope_of_for_loop_variable.mojo"
     "src/basic/variables/use_variables_of_sub_scopes.mojo"
     "src/basic/variables/variable_creation_without_var.mojo"
+    # advanced/comptime
+    "src/advanced/comptime/comptime_assert.mojo"
+    "src/advanced/comptime/comptime_dynamic_value.mojo"
+    "src/advanced/comptime/first_or_zero_plain_if.mojo"
+    "src/advanced/comptime/where_clause.mojo"
     # advanced/lifetimes
     "src/advanced/lifetimes/combined_lifetime_wrong.mojo"
     "src/advanced/lifetimes/copy_values_of_different_origins.mojo"

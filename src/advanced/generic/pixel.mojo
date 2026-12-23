@@ -9,7 +9,7 @@ struct Pixel(Writable):
         self.x = x
         self.y = y
 
-    def write_to[T: Writer](self, mut writer: T):
+    def write_to(self, mut writer: Some[Writer]):
         writer.write("Pixel(", self.x, ", ", self.y, ")")
 
     def __add__(self, other: Pixel) -> Pixel:

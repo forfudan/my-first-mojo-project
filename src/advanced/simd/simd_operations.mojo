@@ -1,0 +1,15 @@
+# src/advanced/simd/simd_operations.mojo
+def main():
+    var a = SIMD[DType.float64, 4](1.0, 5.0, 3.0, 7.0)
+    var b = SIMD[DType.float64, 4](4.0)
+    print("a =", a)
+    print("b =", b)
+    print("Sum of a:", a.reduce_add())
+    print("Max of a:", a.reduce_max())
+    var mask = a.lt(b)
+    print("a.lt(b):", mask)
+    print("Smaller ones:", mask.select(a, b))
+    print("a as int32:", a.cast[DType.int32]())
+    print("a == b:", a == b)
+    print("First two of a:", a.slice[2, offset=0]())
+    print("a joined with b:", a.join(b))
