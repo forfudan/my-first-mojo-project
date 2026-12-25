@@ -48,31 +48,19 @@ struct Triangle(Writable):
         """
         return self.a + self.b + self.c
 
-    def __str__(self) raises -> String:
-        """Returns a string representation of the triangle.
-
-        Returns:
-            A string representation of the triangle.
-
-        Notes:
-            You can use the `str()` or `print()` to call this method.
-        """
-        return "Triangle(a={}, b={}, c={})".format(self.a, self.b, self.c)
-
 
 def main() raises:
     # A valid triangle with sides 3, 4, and 5
     print("Creating a valid triangle with sides 3, 4, and 5:")
     var triangle = Triangle(3, 4, 5)
-    print(String(triangle))
+    print(triangle)
     print("Area: {}".format(triangle.area()))
     print("Perimeter: {}".format(triangle.perimeter()))
 
     # An invalid triangle with sides 1, 2, and 3
     print("\nCreating an invalid triangle with sides 1, 2, and 3:")
-    var invalid_triangle: Triangle
     try:
-        invalid_triangle = Triangle(1, 2, 3)
-        print(String(invalid_triangle))
+        var invalid_triangle = Triangle(1, 2, 3)
+        print(invalid_triangle)
     except e:
         print("Error:", e)
