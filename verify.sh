@@ -59,7 +59,6 @@ EXPECT_FAIL=(
     # basic/errors
     "src/basic/errors/raise_a_string.mojo"
     "src/basic/errors/unhandled_error.mojo"
-    "src/basic/errors/unhandled_error_with_raises_keyword.mojo"
     # basic/functions
     "src/basic/functions/def_read_and_modify.mojo"
     "src/basic/functions/fn_read_and_modify.mojo"

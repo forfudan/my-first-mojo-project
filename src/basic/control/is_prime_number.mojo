@@ -15,7 +15,7 @@ def main():
             print(number, "is a prime number")
 
 
-# import benchmark
+# import std.benchmark as benchmark
 
 
 # def is_prime_number():
@@ -34,6 +34,6 @@ def main():
 #             print(number, "is a prime number")
 
 
-# fn main() raises:
-#     var report = benchmark.run[is_prime_number]()
+# def main() raises:
+#     var report = benchmark.run(is_prime_number)
 #     report.print_full()
