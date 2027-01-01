@@ -1,4 +1,4 @@
-# src/basic/py4mojo/use_py_str.mojo
+# src/basic/py4mojo/use_py_list.mojo
 
 from std.python import Python
 

@@ -1,5 +1,5 @@
 # %%
-# src/basic/controls/is_prime_number.py
+# src/basic/control/is_prime_number.py
 import time
 
 

@@ -3,7 +3,8 @@
 #
 # Runs every .mojo and .py file under src/ to check whether it still works with
 # the current version of Mojo, and reports files that compile but emit
-# deprecation warnings.
+# deprecation warnings. It does not look at the text of the Miji. For that, see
+# tools/check_code.py in the repository MojoMiji.
 #
 # Usage:  pixi run verify              # the whole src/ tree
 #         bash verify.sh src/basic     # one folder (this is what CI does)

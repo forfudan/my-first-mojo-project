@@ -1,4 +1,4 @@
-# src/basic/controls/print_fibonacci_numbers.py
+# src/basic/control/print_fibonacci_numbers.py
 def print_fibonacci(n: int) -> None:
     """Prints the first n Fibonacci numbers."""
     prev = 0

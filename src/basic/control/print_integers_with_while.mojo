@@ -1,4 +1,4 @@
-# src/basic/controls/print_integers_with_while.mojo
+# src/basic/control/print_integers_with_while.mojo
 def main():
     var i = 0
     while i < 5:

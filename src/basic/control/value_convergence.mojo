@@ -1,4 +1,4 @@
-# src/basic/controls/value_convergence.mojo
+# src/basic/control/value_convergence.mojo
 def value_convergence(
     var value: Float64,
     tolerance: Float64 = 0.01,

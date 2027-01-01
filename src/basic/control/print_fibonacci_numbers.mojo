@@ -1,4 +1,4 @@
-# src/basic/controls/print_fibonacci_numbers.mojo
+# src/basic/control/print_fibonacci_numbers.mojo
 def print_fibonacci(n: Int) -> None:
     """Prints the first n Fibonacci numbers."""
     if n > 93:

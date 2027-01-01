@@ -1,4 +1,4 @@
-# src/basic/variables/implicit_copy_between_variables.mojo
+# src/basic/copy/implicit_copy_between_variables.mojo
 def main():
     var a = 1
     var b = a  # Implicitly copy the value of `a` into a new variable `b`

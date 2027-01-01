@@ -1,4 +1,4 @@
-# src/basic/variables/explicit_copy_between_variables.py
+# src/basic/copy/explicit_copy_between_variables.py
 import copy
 
 

@@ -1,4 +1,4 @@
-# src/basic/controls/break_and_else_statement_in_for_loop.py
+# src/basic/control/break_and_else_statement_in_for_loop.py
 def main():
     my_list = [1, 2, 3, 4, 5]
     for i in my_list:

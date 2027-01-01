@@ -1,4 +1,4 @@
-# src/print_odd_numbers_with_for_and_while.mojo
+# src/basic/control/print_odd_numbers_with_for_and_while.mojo
 
 
 def main():

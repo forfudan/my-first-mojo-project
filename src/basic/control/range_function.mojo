@@ -1,4 +1,4 @@
-# src/basic/controls/range_function.mojo
+# src/basic/control/range_function.mojo
 def main():
     for i in range(5):
         print(i, "*", i, "=", i * i)

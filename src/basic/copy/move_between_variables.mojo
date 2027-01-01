@@ -1,4 +1,4 @@
-# src/basic/variables/move_between_variables.mojo
+# src/basic/copy/move_between_variables.mojo
 def main():
     var lst1: List[Int] = [1, 2, 3]
     var lst2 = lst1^

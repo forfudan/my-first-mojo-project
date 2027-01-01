@@ -1,4 +1,4 @@
-# src/basic/controls/conditional_without_elif.mojo
+# src/basic/control/conditional_without_elif.mojo
 def check_even_or_odd(number: Int):
     if number % 2 == 0:
         print(number, "is an even number.")

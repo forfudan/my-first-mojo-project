@@ -1,4 +1,4 @@
-# src/basic/controls/conditional_without_else.py
+# src/basic/control/conditional_without_else.py
 def check_string(s: str) -> None:
     if s == "a":
         print("The string is 'a'.")

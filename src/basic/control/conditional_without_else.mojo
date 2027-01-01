@@ -1,4 +1,4 @@
-# src/basic/controls/conditional_without_else.mojo
+# src/basic/control/conditional_without_else.mojo
 def check_string(s: String) -> None:
     if s == "a":
         print("The string is 'a'.")

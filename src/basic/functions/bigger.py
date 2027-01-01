@@ -1,4 +1,4 @@
-# src/basic/functions/bigger.mojo
+# src/basic/functions/bigger.py
 def bigger(a: int, b: int | None = None) -> int:
     """Returns the bigger of one or two integers.
 

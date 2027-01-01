@@ -1,4 +1,4 @@
-# src/basic/controls/is_prime_number.mojo
+# src/basic/control/is_prime_number.mojo
 def main():
     var start: Int = 10**18
     var sqrt_of_start: Int = 10**9

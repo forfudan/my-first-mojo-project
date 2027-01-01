@@ -1,4 +1,4 @@
-# src/basic/variables/move_between_variables_errors.mojo
+# src/basic/copy/move_between_variables_errors.mojo
 # This code will compile but with warnings
 def main():
     var a = 1

@@ -1,4 +1,4 @@
-# src/basic/controls/range_function.py
+# src/basic/control/range_function.py
 def main():
     for i in range(5):
         print(i, "*", i, "=", i * i)

@@ -1,4 +1,4 @@
-# src/basic/controls/conditional_without_elif.py
+# src/basic/control/conditional_without_elif.py
 def check_even_or_odd(number: int) -> None:
     if number % 2 == 0:
         print(number, "is an even number.")
