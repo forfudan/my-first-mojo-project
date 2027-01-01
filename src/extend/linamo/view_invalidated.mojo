@@ -1,5 +1,5 @@
 # src/extend/linamo/view_invalidated.mojo
-# This code does not compile
+# This code will not compile
 import linamo as la
 
 
