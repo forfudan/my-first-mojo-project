@@ -9,7 +9,7 @@ def main():
         print(i, end=", ")
     print()
 
-    # Copy the value of `a` and let `b` to own it.
+    # Copy the value of `a` and let `b` own it.
     var b = a.copy()
     print("b at address", String(Pointer(to=b)), "with values:")
     for i in b:

@@ -22,7 +22,7 @@ def main():
         var e = d[i]  # Lifetime of `e` starts here, each loop iteration
         print(
             "Idx", i, "of `d` is:", e
-        )  # Lifetime of `e` ends here, out of scope
+        )  # Lifetime of `e` ends here, last used
 
     x += " and I am modified."
     print(y)  # Lifetime of `y` ends here, last used
