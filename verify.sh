@@ -49,6 +49,9 @@ run_with_timeout() {
 EXPECT_FAIL=(
     # apply/matrix
     "src/apply/matrix/view_invalidated_by_write.mojo"
+    # extend/linamo
+    "src/extend/linamo/integer_matrix_solve.mojo"
+    "src/extend/linamo/view_invalidated.mojo"
     # basic/composite
     "src/basic/composite/list_assignment_with_only_equal_sign.mojo"
     "src/basic/composite/list_iteration_before_mojo_v25d4.mojo"
@@ -202,6 +205,27 @@ files=()
 while IFS= read -r f; do
     files+=("${f#./}")
 done < <(find "${roots[@]}" -type f \( -name '*.mojo' -o -name '*.py' \) | sort)
+
+# Folders whose code needs a library version that is not released yet. They
+# are left out until the release, unless VERIFY_PENDING=1 is set. Remove an
+# entry when the release is out and pixi.toml asks for it.
+PENDING=(
+    "src/extend/linamo"  # linamo, after v0.4.0
+)
+if [[ "${VERIFY_PENDING:-0}" != "1" ]]; then
+    kept=()
+    for f in "${files[@]}"; do
+        pending=0
+        for d in "${PENDING[@]}"; do
+            [[ "$f" == "$d"/* ]] && pending=1
+        done
+        (( pending )) || kept+=("$f")
+    done
+    if (( ${#kept[@]} < ${#files[@]} )); then
+        printf "Left out until a release: %s\n" "${PENDING[*]}"
+    fi
+    files=("${kept[@]}")
+fi
 
 total=${#files[@]}
 if (( total == 0 )); then
