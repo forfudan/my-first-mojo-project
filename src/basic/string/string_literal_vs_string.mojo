@@ -10,7 +10,7 @@ def main():
     var ptr2 = s2._ptr_or_data  # Unsafe pointer to the string
 
     print(s1)
-    print("My meta data is store at the address", String(ImmPointer(to=s1)))
+    print("My metadata is stored at the address", String(ImmPointer(to=s1)))
     print("My first letter is stored at the address ", ptr1)
     for i in range(66):
         # Print each character of the string literal unsafely
@@ -18,7 +18,7 @@ def main():
     print()
     print("=" * 80)
     print(s2)
-    print("My meta data is stored at the address", String(Pointer(to=s2)))
+    print("My metadata is stored at the address", String(Pointer(to=s2)))
     print("My first letter is stored at the address", ptr2)
     for i in range(51):
         # Print each character of the string unsafely

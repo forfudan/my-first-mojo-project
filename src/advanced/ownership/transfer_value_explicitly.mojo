@@ -2,7 +2,7 @@
 def main():
     var a: List[Float64] = [1.0, 2.0, 3.0, 4.0]
     print(
-        "The meta data of the list `a` is stored at address",
+        "The metadata of the list `a` is stored at address",
         String(Pointer(to=a)),
         "\nThe first element of the list `a` is stored at address",
         a.unsafe_ptr(),
@@ -16,7 +16,7 @@ def main():
     # Transfer ownership from `a` to `b`
     var b = a^
     print(
-        "The meta data of the list `b` is stored at address",
+        "The metadata of the list `b` is stored at address",
         String(Pointer(to=b)),
         "\nThe first element of the list `b` is stored at address",
         b.unsafe_ptr(),

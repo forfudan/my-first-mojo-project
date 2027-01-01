@@ -24,7 +24,7 @@ def main():
         print(i, end=", ")
     print()
 
-    # After copy the value, `a` is still valid.
+    # After copying the value, `a` is still valid.
     print("a at address", String(Pointer(to=a)), "with values:")
     for i in a:
         print(i, end=", ")
