@@ -1,22 +1,12 @@
 #!/usr/bin/env bash
-# verify.sh — Mojo Miji Tutorial Syntax Verification
+# Run all examples in src/ and report the files that fail or that give
+# deprecation warnings. CI uses this script, too. To check the text of the Miji,
+# run tools/check_code.py in the repository MojoMiji.
 #
-# Runs every .mojo and .py file under src/ to check whether it still works with
-# the current version of Mojo, and reports files that compile but emit
-# deprecation warnings. It does not look at the text of the Miji. For that, see
-# tools/check_code.py in the repository MojoMiji.
+# Usage:  pixi run verify              # all files
+#         bash verify.sh src/basic     # one folder
 #
-# Usage:  pixi run verify              # the whole src/ tree
-#         bash verify.sh src/basic     # one folder (this is what CI does)
-#
-# Exit code:
-#   0  — no unexpected failures and no unexpected warnings
-#   1  — at least one file that should pass actually failed,
-#        or at least one file emitted an unexpected deprecation warning
-#
-# This script is the single source of truth for what is expected to pass, to
-# fail, or to be skipped. CI calls it too, so the lists below can never drift
-# apart from what you see locally.
+# The exit code is 1 if there is an unexpected failure or warning.
 
 # ── Colours ──────────────────────────────────────────────────────────
 RED='\033[0;31m'
@@ -45,8 +35,7 @@ run_with_timeout() {
 }
 
 # ── Expected failures ────────────────────────────────────────────────
-# Files that are *intentionally* broken (compilation or runtime errors)
-# to demonstrate error scenarios in the tutorial.
+# These files show errors on purpose.
 EXPECT_FAIL=(
     # apply/matrix
     "src/apply/matrix/view_invalidated_by_write.mojo"
@@ -122,26 +111,15 @@ EXPECT_FAIL=(
 )
 
 # ── Expected warnings ────────────────────────────────────────────────
-# The warning gate below only looks at *deprecation* warnings, i.e. syntax that
-# Mojo is phasing out. Style hints ("assignment never used", "'except' logic is
-# unreachable", …) are ignored: a teaching example triggers them on purpose.
-#
-# Files listed here *deliberately* use deprecated syntax, because the Miji shows
-# them to explain what older code looks like. They must still compile; their
-# deprecation warnings are expected and are not reported.
+# These files use deprecated syntax on purpose. Other warnings, e.g., for unused
+# variables, are always ignored.
 EXPECT_WARN=(
-    # Empty since Mojo v1.1.0 turned the last of these deprecations into errors.
+    # Empty since Mojo v1.1.0.
 )
 
 # ── Skip list ────────────────────────────────────────────────────────
-# Files that cannot be *run* in an automated (non-interactive) setting:
-#   - uses input()        → hangs waiting for stdin
-#   - infinite loop       → never terminates
-#   - too slow            → the Miji shows a truncated run
-#   - no main function    → package / module file
-#   - needs a build step  → imports a module that has to be compiled first
-# Mojo files here are still *compiled*, and Python files are still
-# *syntax-checked*, so that they cannot silently rot when the language changes.
+# These files are only compiled (or parsed, for Python), because they wait for
+# input, run too long, have no main function, or need a build step.
 SKIP=(
     # basic/control — interactive, infinite loop, or too slow
     "src/basic/control/give_commands.mojo"
@@ -189,7 +167,6 @@ in_list() {
     return 1
 }
 
-# Only *deprecation* warnings gate the build; style hints are noise here.
 deprecations() {
     printf '%s\n' "$1" | grep -a 'warning:.*deprecated'
 }
@@ -203,9 +180,8 @@ while IFS= read -r f; do
     files+=("${f#./}")
 done < <(find "${roots[@]}" -type f \( -name '*.mojo' -o -name '*.py' \) | sort)
 
-# Folders whose code needs a library version that is not released yet. They
-# are left out until the release, unless VERIFY_PENDING=1 is set. Remove an
-# entry when the release is out and pixi.toml asks for it.
+# Folders that need a library version that is not released yet. Set
+# VERIFY_PENDING=1 to include them.
 PENDING=(
     "src/extend/linamo"  # linamo, after v0.4.0
 )
