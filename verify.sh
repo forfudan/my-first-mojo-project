@@ -156,6 +156,8 @@ SKIP=(
     # advanced/lifetimes — interactive
     "src/advanced/lifetimes/combined_lifetime.mojo"
     "src/advanced/lifetimes/combined_lifetime_string.mojo"
+    # advanced/unsafe — frees the same memory twice on purpose
+    "src/advanced/unsafe/raw_shelf.mojo"
     # advanced/parameterization — interactive
     "src/advanced/parameterization/print_sentences.mojo"
     "src/advanced/parameterization/print_sentences_argument.mojo"

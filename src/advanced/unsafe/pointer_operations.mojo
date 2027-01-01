@@ -12,5 +12,5 @@ def main():
     print("First element: ", ptr[unsafe_offset=0])
     print("Third element: ", ptr.unsafe_offset(2)[unsafe_offset=0])
 
-    # Nothing stops the following line. There is no tenth element.
+    # There is no tenth element
     print("Out of bounds:  ", ptr[unsafe_offset=9])
