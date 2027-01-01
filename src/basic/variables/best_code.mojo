@@ -4,7 +4,7 @@ def main():
     var mapping: List[String] = ["A", "C"]  # the current codes
     var current: List[Int] = [5, 2]  # the current costs, lower is better
     var codes: List[String] = ["A", "B", "C"]
-    var costs: List[List[Int]] = [[5, 3, 4], [7, 8, 2]]
+    var costs: List[List[Int]] = [[5, 3, 4], [7, 8, 2]]  # one row for each root
 
     for i in range(len(roots)):
         var best = current[i]
