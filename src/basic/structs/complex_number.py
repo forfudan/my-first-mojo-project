@@ -62,7 +62,10 @@ def main():
     print("c1 + c3 =", c1 + c3)
     print("c1 - c3 =", c1 - c3)
     print("c1 * c3 =", c1 * c3)
-    print("c1 / c3 =:", c1 / c3)
+    try:
+        print("c1 / c3 =:", c1 / c3)
+    except ZeroDivisionError as e:
+        print("c1 / c3 raised:", e)
 
 
 main()
