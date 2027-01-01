@@ -163,8 +163,6 @@ SKIP=(
     "src/advanced/parameterization/print_sentences.mojo"
     "src/advanced/parameterization/print_sentences_argument.mojo"
     "src/advanced/parameterization/print_sentences_parameter.mojo"
-    # advanced/simd — long-running benchmark
-    "src/advanced/simd/simd_performance_benchmark.mojo"
     # apply/calendar — module files (no main)
     "src/apply/calendar/calendar.mojo"
     "src/apply/calendar/month.mojo"
