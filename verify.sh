@@ -200,26 +200,6 @@ while IFS= read -r f; do
     files+=("${f#./}")
 done < <(find "${roots[@]}" -type f \( -name '*.mojo' -o -name '*.py' \) | sort)
 
-# Folders that need a library version that is not released yet. Set
-# VERIFY_PENDING=1 to include them.
-PENDING=(
-    "src/extend/linamo"  # linamo, after v0.4.0
-)
-if [[ "${VERIFY_PENDING:-0}" != "1" ]]; then
-    kept=()
-    for f in "${files[@]}"; do
-        pending=0
-        for d in "${PENDING[@]}"; do
-            [[ "$f" == "$d"/* ]] && pending=1
-        done
-        (( pending )) || kept+=("$f")
-    done
-    if (( ${#kept[@]} < ${#files[@]} )); then
-        printf "Left out until a release: %s\n" "${PENDING[*]}"
-    fi
-    files=("${kept[@]}")
-fi
-
 total=${#files[@]}
 if (( total == 0 )); then
     printf "${YELLOW}Warning:${NC} no .mojo or .py files found in %s\n" "${roots[*]}"
