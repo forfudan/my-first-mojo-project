@@ -42,6 +42,8 @@ EXPECT_FAIL=(
     # extend/linamo
     "src/extend/linamo/integer_matrix_solve.mojo"
     "src/extend/linamo/view_invalidated.mojo"
+    # basic/collections
+    "src/basic/collections/dict_missing_key_errors.mojo"
     # basic/composite
     "src/basic/composite/list_assignment_with_only_equal_sign.mojo"
     "src/basic/composite/list_iteration_before_mojo_v25d4.mojo"
