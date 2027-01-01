@@ -1,4 +1,4 @@
-# src/basic/controls/conditional_without_else_fix.mojo
+# src/basic/control/non_exhaustive_conditional_fix.mojo
 def check_string(s: String) -> String:
     if s == "a":
         return "The string is 'a'."

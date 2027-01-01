@@ -1,4 +1,4 @@
-# src/basic/controls/conditional_without_else.mojo
+# src/basic/control/non_exhaustive_conditional.mojo
 # This code will not compile
 def check_string(s: String) -> String:
     if s == "a":
