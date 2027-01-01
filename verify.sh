@@ -151,8 +151,6 @@ SKIP=(
     "src/basic/packages/expenses/expense.mojo"
     "src/basic/packages/expenses/report.mojo"
     "src/basic/packages/one_file/expenses.mojo"
-    "src/basic/packages/point_type/__init__.mojo"
-    "src/basic/packages/point_type/point.mojo"
     # advanced/lifetimes — interactive
     "src/advanced/lifetimes/combined_lifetime.mojo"
     "src/advanced/lifetimes/combined_lifetime_string.mojo"
