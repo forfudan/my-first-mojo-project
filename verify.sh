@@ -59,6 +59,8 @@ EXPECT_FAIL=(
     "src/basic/enums/keyword_as_name.mojo"
     "src/basic/enums/non_exhaustive_enum.mojo"
     "src/basic/enums/union_without_traits.mojo"
+    # basic/files — writes to a file opened with "r", an error with ASSERT=all
+    "src/basic/files/lost_text.mojo"
     # basic/errors
     "src/basic/errors/mixed_error_types.mojo"
     "src/basic/errors/raise_a_string.mojo"
@@ -141,6 +143,14 @@ SKIP=(
     # basic/errors — requires stdin
     "src/basic/errors/propagate_errors.mojo"
     # basic/packages — module files (no main)
+    "src/basic/files/exercise/expenses/__init__.mojo"
+    "src/basic/files/exercise/expenses/expense.mojo"
+    "src/basic/files/exercise/expenses/file.mojo"
+    "src/basic/files/exercise/expenses/report.mojo"
+    "src/basic/packages/expenses/__init__.mojo"
+    "src/basic/packages/expenses/expense.mojo"
+    "src/basic/packages/expenses/report.mojo"
+    "src/basic/packages/one_file/expenses.mojo"
     "src/basic/packages/point_type/__init__.mojo"
     "src/basic/packages/point_type/point.mojo"
     # advanced/lifetimes — interactive

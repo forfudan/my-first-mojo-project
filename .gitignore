@@ -25,6 +25,7 @@ tempCodeRunnerFile*
 *test.mojo
 *test.py
 test*.mojo
+!src/**/test_*.mojo
 
 # Specific files
 src/mojo2py
