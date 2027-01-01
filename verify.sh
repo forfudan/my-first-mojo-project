@@ -110,6 +110,7 @@ EXPECT_FAIL=(
     "src/advanced/comptime/where_clause.mojo"
     # advanced/lifetimes
     "src/advanced/lifetimes/combined_lifetime_wrong.mojo"
+    "src/advanced/lifetimes/conveyor_belt_append_errors.mojo"
     "src/advanced/lifetimes/copy_values_of_different_origins.mojo"
     # advanced/ownership
     "src/advanced/ownership/compile_exercise_2.mojo"
