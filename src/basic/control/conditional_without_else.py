@@ -8,7 +8,7 @@ def check_string(s: str) -> None:
         print("The string is 'c'.")
 
 
-def main() -> None:
+def main():
     check_string("a")
     check_string("b")
     check_string("c")

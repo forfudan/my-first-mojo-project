@@ -2,7 +2,7 @@
 def main():
     var a = 1
     var b = a  # Implicitly copy the value of `a` into a new variable `b`
-    # This is equivalent to `var b = a.copy()`
+    # By default, this is the same as `var b = a.copy()`
     print("a =", a)
     print("b =", b)
     print(
@@ -14,7 +14,7 @@ def main():
     var str2 = (
         str1  # Implicitly copy the value of `str1` into a new variable `str2`
     )
-    # This is equivalent to `var str2 = str1.copy()`
+    # By default, this is the same as `var str2 = str1.copy()`
     print("str1 =", str1)
     print("str2 =", str2)
     print(
@@ -24,7 +24,7 @@ def main():
 
     var bool1: Bool = True
     var bool2 = bool1  # Implicitly copy the value of `bool1` into a new variable `bool2`
-    # This is equivalent to `var bool2 = bool1.copy()`
+    # By default, this is the same as `var bool2 = bool1.copy()`
     print("bool1 =", bool1)
     print("bool2 =", bool2)
     print(

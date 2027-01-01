@@ -16,4 +16,4 @@ def main():
 
     match todo[0]:
         case Task(done=done):
-            done = True
+            done = True  # error: expression must be mutable in assignment

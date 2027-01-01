@@ -8,7 +8,7 @@ def main():
 
     # Print the list
     for i in my_list:
-        print(i, end=" ")  # Output: 1 2 3 4 5
+        print(i, end=" ")
 
 
 main()

@@ -1,5 +1,5 @@
 # src/basic/control/non_exhaustive_conditional.py
-def check_string(s: str):
+def check_string(s: str) -> str:
     if s == "a":
         return "The string is 'a'."
     elif s == "b":

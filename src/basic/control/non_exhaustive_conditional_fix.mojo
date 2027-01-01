@@ -10,11 +10,8 @@ def check_string(s: String) -> String:
         return "The string is not 'a', 'b', or 'c'."
 
 
-def main():
+def main() -> None:
     print(check_string("a"))
     print(check_string("b"))
     print(check_string("c"))
     print(check_string("d"))
-
-
-# End of the code
