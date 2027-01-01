@@ -112,6 +112,8 @@ EXPECT_FAIL=(
     "src/advanced/lifetimes/combined_lifetime_wrong.mojo"
     "src/advanced/lifetimes/copy_values_of_different_origins.mojo"
     # advanced/ownership
+    "src/advanced/ownership/compile_exercise_2.mojo"
+    "src/advanced/ownership/compile_exercise_3.mojo"
     "src/advanced/ownership/lifetime_owner_reference.mojo"
     "src/advanced/ownership/transfer_value_and_use_again.mojo"
     # advanced/references
