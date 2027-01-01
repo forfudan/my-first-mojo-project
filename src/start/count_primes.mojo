@@ -18,6 +18,7 @@ def count_primes(limit: Int) -> Int:
 
 
 def main():
+    var limit = 300_000
     var start = perf_counter()
-    print(count_primes(300_000), "primes below 300000")
+    print(count_primes(limit), "primes below", limit)
     print(perf_counter() - start, "seconds")
