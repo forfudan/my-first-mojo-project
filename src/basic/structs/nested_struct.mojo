@@ -3,15 +3,11 @@ from std.reflection import reflect
 from std.sys import size_of
 
 
+@fieldwise_init
 struct Date(Copyable):
     var year: UInt16
     var month: UInt8
     var day: UInt8
-
-    def __init__(out self, year: UInt16, month: UInt8, day: UInt8):
-        self.year = year
-        self.month = month
-        self.day = day
 
 
 struct Student:
