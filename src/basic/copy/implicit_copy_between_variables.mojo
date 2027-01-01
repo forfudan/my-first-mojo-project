@@ -21,13 +21,3 @@ def main():
         "str1 and str2 has the same address:",
         Pointer(to=str1) == Pointer(to=str2),
     )
-
-    var bool1: Bool = True
-    var bool2 = bool1  # Implicitly copy the value of `bool1` into a new variable `bool2`
-    # By default, this is the same as `var bool2 = bool1.copy()`
-    print("bool1 =", bool1)
-    print("bool2 =", bool2)
-    print(
-        "bool1 and bool2 has the same address:",
-        Pointer(to=bool1) == Pointer(to=bool2),
-    )
