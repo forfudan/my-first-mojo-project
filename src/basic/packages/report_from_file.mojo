@@ -19,7 +19,7 @@ def read_expenses(path: String) raises -> List[Expense]:
             expenses.append(
                 Expense(String(cells[0]), String(cells[1]), Int(cells[2]))
             )
-        except e:
+        except as e:
             raise Error(t"{path}, line {number}: {e}")
     return expenses^
 
