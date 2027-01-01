@@ -170,6 +170,10 @@ SKIP=(
     "src/apply/snake/board.mojo"
     "src/apply/snake/game.mojo"
     "src/apply/snake/snake.mojo"
+    # advanced/mojo4py — extension modules, imported by the Python programs
+    "src/advanced/mojo4py/fast_words.mojo"
+    "src/advanced/mojo4py/faster_words.mojo"
+    "src/advanced/mojo4py/exercise/fast_words.mojo"
     # mojo2py — a Python extension module, and the script that imports it
     "src/mojo2py/mojo_module.mojo"
     "src/mojo2py/python_program.py"
