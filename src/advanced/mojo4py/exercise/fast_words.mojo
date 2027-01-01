@@ -45,9 +45,9 @@ def py_count_differences(
 
 
 @export
-def PyInit_fast_words() abi(.c) -> PythonObject:
+def PyInit_fast_words() abi(.c) -> PythonObject:  # Name of the file
     try:
-        var module = PythonModuleBuilder("fast_words")
+        var module = PythonModuleBuilder("fast_words")  # Name of the file
         module.def_function[py_edit_distance]("edit_distance")
         module.def_function[py_count_differences]("count_differences")
         return module.finalize()

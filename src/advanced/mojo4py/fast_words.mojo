@@ -25,9 +25,9 @@ def py_edit_distance(a: PythonObject, b: PythonObject) raises -> PythonObject:
 
 
 @export
-def PyInit_fast_words() abi(.c) -> PythonObject:
+def PyInit_fast_words() abi(.c) -> PythonObject:  # Name of the file
     try:
-        var module = PythonModuleBuilder("fast_words")
+        var module = PythonModuleBuilder("fast_words")  # Name of the file
         module.def_function[py_edit_distance]("edit_distance")
         return module.finalize()
     except e:
