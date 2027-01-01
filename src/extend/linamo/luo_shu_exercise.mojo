@@ -8,8 +8,8 @@ def is_magic(m: la.Matrix[Int64]) raises -> Bool:
         return False
     var target = la.trace(m)  # The main diagonal
     return (
-        la.all(la.sum(m, 0) == target)  # The columns
-        and la.all(la.sum(m, 1) == target)  # The rows
+        la.all(la.sum(m, axis=0) == target)  # The columns
+        and la.all(la.sum(m, axis=1) == target)  # The rows
         and la.trace(m[::-1, :]) == target  # The other diagonal
     )
 

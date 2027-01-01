@@ -3,7 +3,7 @@ import numpy as np
 
 
 def main():
-    # Five measurements of y at x = 1, 2, 3, 4, 5
+    # The height y of a bean sprout in cm on the days x = 1, 2, 3, 4, 5
     # We look for a and b, so that y is close to a + b * x
     m = np.array(
         [[1, 1], [1, 2], [1, 3], [1, 4], [1, 5]], dtype=np.float64

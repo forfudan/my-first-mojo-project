@@ -5,8 +5,8 @@ import numpy as np
 def main():
     x = np.array([[1.0, 2.0, 3.0], [5.0, 6.0, 10.0]])
     print(np.sum(x))  # All elements
-    print(np.sum(x, axis=0))  # Along the rows: one sum for each column
-    print(np.mean(x, axis=1))  # Along the columns: one mean for each row
+    print(np.sum(x, axis=0))  # Combine the rows: one sum for each column
+    print(np.mean(x, axis=1))  # Combine the columns: one mean for each row
 
     big = x > 4.0  # A mask of booleans
     print(big)
