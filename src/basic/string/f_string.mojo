@@ -2,7 +2,7 @@
 # This code will not compile
 def main():
     var a = String("Today is {day} {month} {year}").format(
-        day=1, month="Janurary", year=2023
+        day=1, month="January", year=2023
     )
     var b = String("{0:.2f} plus {1:.2%} equals {2:.3g}").format(
         1.1, 2.34, 3.45

@@ -2,7 +2,7 @@
 def main():
     my_list = [1, 2, 3, 4, 5]
 
-    # Change teh variable i inside the loop
+    # Change the variable i inside the loop
     for i in my_list:
         i = i + 1
 

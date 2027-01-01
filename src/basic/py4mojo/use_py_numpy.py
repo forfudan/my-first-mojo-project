@@ -11,7 +11,7 @@ def main():
 
     print("Array a (5x2):\n", a, end="\n\n", sep="")
     print("Array b (2x5):\n", b, end="\n\n", sep="")
-    print("Result of a * b:\n", a_mul_b, end="\n\n", sep="")
+    print("Result of a @ b:\n", a_mul_b, end="\n\n", sep="")
 
 
 main()
