@@ -65,11 +65,14 @@ EXPECT_FAIL=(
     "src/basic/errors/unhandled_error.mojo"
     "src/basic/errors/unhandled_error_types.mojo"
     # basic/functions
+    "src/basic/functions/add_total_errors.mojo"
+    "src/basic/functions/capture_errors.mojo"
     "src/basic/functions/def_read_and_modify.mojo"
     "src/basic/functions/fn_read_and_modify.mojo"
     "src/basic/functions/keywords_deprecation.mojo"
     "src/basic/functions/lambda_not_fully_typed.mojo"
     "src/basic/functions/read_keyword_change.mojo"
+    "src/basic/functions/with_zero_errors.mojo"
     # basic/matching
     "src/basic/matching/guard_falls_through.mojo"
     "src/basic/matching/if_case_scope.mojo"
@@ -91,11 +94,13 @@ EXPECT_FAIL=(
     "src/basic/types/integer_exercise_fix_operations.mojo"
     "src/basic/types/integer_operations_on_incompatible_types.mojo"
     # basic/variables
+    "src/basic/variables/find_errors_exercise.mojo"
     "src/basic/variables/reassign_values_with_different_types.mojo"
     "src/basic/variables/redefinition.mojo"
     "src/basic/variables/scope_of_for_loop_variable.mojo"
     "src/basic/variables/use_variables_of_sub_scopes.mojo"
     "src/basic/variables/variable_creation_without_var.mojo"
+    "src/basic/variables/variable_set_in_branches_errors.mojo"
     # advanced/comptime
     "src/advanced/comptime/comptime_assert.mojo"
     "src/advanced/comptime/comptime_dynamic_value.mojo"
