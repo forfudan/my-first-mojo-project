@@ -54,8 +54,8 @@ def main() raises:
     print("Creating a valid triangle with sides 3, 4, and 5:")
     var triangle = Triangle(3, 4, 5)
     print(triangle)
-    print("Area: {}".format(triangle.area()))
-    print("Perimeter: {}".format(triangle.perimeter()))
+    print(t"Area: {triangle.area()}")
+    print(t"Perimeter: {triangle.perimeter()}")
 
     # An invalid triangle with sides 1, 2, and 3
     print("\nCreating an invalid triangle with sides 1, 2, and 3:")

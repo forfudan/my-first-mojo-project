@@ -55,9 +55,7 @@ class Triangle:
         Notes:
             You can use the `str()` or `print()` to call this method.
         """
-        return "Triangle(a={}, b={}, c={})".format(
-            self.a, self.b, self.c
-        )
+        return String(t"Triangle(a={self.a}, b={self.b}, c={self.c})")
 
 
 def main():
@@ -65,8 +63,8 @@ def main():
     print("Creating a valid triangle with sides 3, 4, and 5:")
     triangle = Triangle(3, 4, 5)
     print(triangle)
-    print("Area: {}".format(triangle.area()))
-    print("Perimeter: {}".format(triangle.perimeter()))
+    print(t"Area: {triangle.area()}")
+    print(t"Perimeter: {triangle.perimeter()}")
 
     # An invalid triangle with sides 1, 2, and 3
     print("\nCreating an invalid triangle with sides 1, 2, and 3:")

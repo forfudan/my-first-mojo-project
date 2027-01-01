@@ -15,12 +15,13 @@ defaults:
 
 jobs:
   test:
-    name: "Test: ${{ matrix.folder }}"
-    runs-on: macos-latest
+    name: "Test: ${{ matrix.folder }} (${{ matrix.os }})"
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
+        os: [macos-latest, ubuntu-latest]
         folder: [start, move, basic, advanced, apply, extend]
     steps:
       - uses: actions/checkout@v4

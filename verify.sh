@@ -90,8 +90,6 @@ EXPECT_FAIL=(
     "src/basic/string/f_string.mojo"
     "src/basic/string/string_len.mojo"
     "src/basic/string/string_positional_indexing.mojo"
-    # basic/structs — the ZeroDivisionError traceback is printed in the Miji
-    "src/basic/structs/complex_number.py"
     # basic/types
     "src/basic/types/boolean_implicit_conversion_to_int.mojo"
     "src/basic/types/incompatible_literal_type_and_annotation.mojo"
