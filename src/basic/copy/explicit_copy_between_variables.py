@@ -24,7 +24,7 @@ def main():
     # `lst1` is now referring to a list object with three integers
     lst2: list[int] = (
         lst1.copy()
-    )  # `lst2` is now referring to the same list object as `lst1`
+    )  # `lst2` is now referring to a new list object with the same items
     print("lst1 =", lst1)
     print("lst2 =", lst2)
     print("lst1 and lst2 are the same object:", id(lst1) == id(lst2))
