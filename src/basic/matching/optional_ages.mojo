@@ -1,11 +1,11 @@
 # src/basic/matching/optional_ages.mojo
 def how_old(name: String, ages: Dict[String, Int]) -> String:
     match ages.get(name):
-        case .Some(age) if age < 18:
+        case .some(age) if age < 18:
             return String(name, " is ", age, ". Too young for coffee.")
-        case .Some(age):
+        case .some(age):
             return String(name, " is ", age, ".")
-        case .None:
+        case .none:
             return String("I don't know ", name, " yet.")
 
 

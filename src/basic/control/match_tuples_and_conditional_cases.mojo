@@ -1,4 +1,4 @@
-# src/basic/control/match_tuples_and_guards.mojo
+# src/basic/control/match_tuples_and_conditional_cases.mojo
 def where_is(px: Int, py: Int) -> String:
     match (px, py):
         case (0, 0):

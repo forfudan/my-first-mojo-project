@@ -14,4 +14,4 @@ def main():
     print("Number of fields:", info.field_count())
     comptime for i in range(info.field_count()):
         comptime name = info.field_names()[i]
-        print("  ", name, ":", info.field_at[i].name())
+        print("  ", name, ":", info.FieldAt[i].name())

@@ -47,6 +47,8 @@ run_with_timeout() {
 # Files that are *intentionally* broken (compilation or runtime errors)
 # to demonstrate error scenarios in the tutorial.
 EXPECT_FAIL=(
+    # apply/matrix
+    "src/apply/matrix/view_invalidated_by_write.mojo"
     # basic/composite
     "src/basic/composite/list_assignment_with_only_equal_sign.mojo"
     "src/basic/composite/list_iteration_before_mojo_v25d4.mojo"
@@ -56,15 +58,26 @@ EXPECT_FAIL=(
     "src/basic/copy/implicit_copy_between_variables_errors.mojo"
     # basic/docstring
     "src/basic/docstring/docstring.mojo"
+    # basic/enums
+    "src/basic/enums/enum_has_no_value.mojo"
+    "src/basic/enums/generic_union_without_deinitable.mojo"
+    "src/basic/enums/keyword_as_name.mojo"
+    "src/basic/enums/non_exhaustive_enum.mojo"
+    "src/basic/enums/union_without_traits.mojo"
     # basic/errors
+    "src/basic/errors/mixed_error_types.mojo"
     "src/basic/errors/raise_a_string.mojo"
     "src/basic/errors/unhandled_error.mojo"
+    "src/basic/errors/unhandled_error_types.mojo"
     # basic/functions
     "src/basic/functions/def_read_and_modify.mojo"
     "src/basic/functions/fn_read_and_modify.mojo"
     "src/basic/functions/keywords_deprecation.mojo"
+    "src/basic/functions/lambda_not_fully_typed.mojo"
     "src/basic/functions/read_keyword_change.mojo"
     # basic/matching
+    "src/basic/matching/guard_falls_through.mojo"
+    "src/basic/matching/if_case_scope.mojo"
     "src/basic/matching/list_match_without_default.mojo"
     "src/basic/matching/list_unpacking_wrong_length.mojo"
     "src/basic/matching/names_read_only.mojo"
@@ -149,6 +162,12 @@ SKIP=(
     "src/advanced/parameterization/print_sentences_parameter.mojo"
     # advanced/simd — long-running benchmark
     "src/advanced/simd/simd_performance_benchmark.mojo"
+    # apply/calendar — module files (no main)
+    "src/apply/calendar/calendar.mojo"
+    "src/apply/calendar/month.mojo"
+    # apply/matrix — the package matmojo (no main)
+    "src/apply/matrix/matmojo/__init__.mojo"
+    "src/apply/matrix/matmojo/matrix.mojo"
     # apply/snake — interactive game
     "src/apply/snake/board.mojo"
     "src/apply/snake/game.mojo"

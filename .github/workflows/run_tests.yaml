@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        folder: [start, move, basic, advanced, extend]
+        folder: [start, move, basic, advanced, apply, extend]
     steps:
       - uses: actions/checkout@v4
 

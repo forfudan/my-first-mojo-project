@@ -3,7 +3,7 @@ from std.memory import alloc, dealloc, Layout, unsafe_destroy_n
 
 
 def main():
-    var allocation = alloc(Layout[String](count=3))
+    var allocation = alloc(Layout[String](length=3))
     var ptr = allocation.unsafe_ptr()
     for i in range(len(allocation)):
         ptr.unsafe_offset(i).unsafe_write(String("Mojo ") + String(i))

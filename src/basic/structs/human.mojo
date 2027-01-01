@@ -26,7 +26,7 @@ struct Human:
 
 def main():
     var human = Human(
-        "Yuhao Zihong Mengzexianke Xianyong Zhu",
+        "Yuhao Zihong Xianyong Mengzexianke Zhu",
         124,
         1.70,
         [UInt16(1901), UInt16(2), UInt16(5)],
@@ -35,7 +35,7 @@ def main():
     print("Fields of `human: Human` on stack")
     print("Byte 0x00-0x07 should be `data: Pointer`:", end=" ")
     print(ptr.unsafe_offset(0).unsafe_bitcast[Int]()[unsafe_offset=0])
-    print("Byte 0x08-0x0f should be `size: Int`:", end=" ")
+    print("Byte 0x08-0x0f should be `length: Int`:", end=" ")
     print(ptr.unsafe_offset(8).unsafe_bitcast[Int]()[unsafe_offset=0])
     print("Byte 0x18 should be `age: UInt8`:", end=" ")
     print(ptr.unsafe_offset(24).unsafe_bitcast[UInt8]()[unsafe_offset=0])
@@ -43,9 +43,9 @@ def main():
     print(ptr.unsafe_offset(26).unsafe_bitcast[Float16]()[unsafe_offset=0])
     print("Byte 0x20-0x27 should be `data: Pointer`:", end=" ")
     print(ptr.unsafe_offset(32).unsafe_bitcast[Int]()[unsafe_offset=0])
-    print("Byte 0x28-0x2f should be `size: Int`:", end=" ")
+    print("Byte 0x28-0x2f should be `capacity: Int`:", end=" ")
     print(ptr.unsafe_offset(40).unsafe_bitcast[Int]()[unsafe_offset=0])
-    print("Byte 0x30-0x37 should be `capacity: Int`:", end=" ")
+    print("Byte 0x30-0x37 should be `length: Int`:", end=" ")
     print(ptr.unsafe_offset(48).unsafe_bitcast[Int]()[unsafe_offset=0])
     print("========================================")
     print("Data of `date: List[UInt16]` on heap")

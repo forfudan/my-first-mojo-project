@@ -28,4 +28,4 @@ test*.mojo
 
 # Specific files
 src/mojo2py
-src/apply
+src/apply/snake

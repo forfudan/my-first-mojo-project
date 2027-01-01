@@ -1,4 +1,4 @@
-# src/basic/controls/break_and_else_statement_in_for_loop.mojo
+# src/basic/control/break_in_nested_loops.mojo
 def main():
     var my_list = [1, 2, 3, 4, 5]
     for i in my_list:

@@ -1,4 +1,4 @@
-# src/basic/controls/print_calendar.mojo
+# src/basic/control/print_calendar.mojo
 def print_calendar(year: Int) -> None:
     """Prints the calendar for the given year.
 

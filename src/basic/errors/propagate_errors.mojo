@@ -3,7 +3,7 @@ def divide(x: Float64, y: Float64) raises -> Float64:
     if y == 0:
         raise Error("Error in `divide()`: Cannot divide by zero")
     else:
-        return x // y
+        return x / y
 
 
 def area_when_radius_is_ratio(a: Float64, b: Float64) raises -> Float64:
@@ -12,7 +12,7 @@ def area_when_radius_is_ratio(a: Float64, b: Float64) raises -> Float64:
 
     try:
         radius = divide(a, b)
-    except e:
+    except as e:
         var new_error = Error(
             "\nError in `area_when_radius_is_ratio()`: The radius is not a"
             " valid ratio\nTraced back: "
