@@ -22,7 +22,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [macos-latest, ubuntu-latest]
-        folder: [start, move, basic, advanced, apply, extend]
+        folder: [start, move, basic, advanced, apply, extend, misc]
     steps:
       - uses: actions/checkout@v4
 
