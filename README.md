@@ -70,3 +70,7 @@ If the first line of a code block in the book is a path, e.g., `# src/start/coun
 ## Errors and suggestions
 
 If you find an error in a program or in the book, please open an issue in the [repository of the book](https://github.com/forfudan/MojoMiji).
+
+## License
+
+The programs in this repository are under the [Apache License 2.0](LICENSE), so you can change them and use them in your own projects. The text and the figures of the book have [their own license](https://github.com/forfudan/MojoMiji/blob/main/LICENSE).
