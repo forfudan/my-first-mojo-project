@@ -65,7 +65,6 @@ EXPECT_FAIL=(
     # basic/files — writes to a file opened with "r", an error with ASSERT=all
     "src/basic/files/lost_text.mojo"
     # basic/errors
-    "src/basic/errors/mixed_error_types.mojo"
     "src/basic/errors/raise_a_string.mojo"
     "src/basic/errors/unhandled_error.mojo"
     "src/basic/errors/unhandled_error_types.mojo"
@@ -111,6 +110,8 @@ EXPECT_FAIL=(
     "src/advanced/comptime/comptime_dynamic_value.mojo"
     "src/advanced/comptime/first_or_zero_plain_if.mojo"
     "src/advanced/comptime/where_clause.mojo"
+    # advanced/function_arguments
+    "src/advanced/function_arguments/raising_function_errors.mojo"
     # advanced/lifetimes
     "src/advanced/lifetimes/combined_lifetime_wrong.mojo"
     "src/advanced/lifetimes/conveyor_belt_append_errors.mojo"

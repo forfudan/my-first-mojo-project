@@ -1,9 +1,11 @@
 # src/basic/functions/capture_errors.mojo
 # This code will not compile
 def main():
-    var limit = 10
+    var numbers: List[Int] = [3, 14, 15, 9]
+    var target = 10
 
-    def is_big(x: Int) -> Bool:
-        return x > limit
+    def closer(a: Int, b: Int) -> Bool:
+        return abs(a - target) < abs(b - target)
 
-    print(is_big(14))
+    sort(numbers, closer)
+    print(numbers)

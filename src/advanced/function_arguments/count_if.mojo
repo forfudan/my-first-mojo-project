@@ -1,4 +1,4 @@
-# src/basic/functions/count_if.mojo
+# src/advanced/function_arguments/count_if.mojo
 def count_if(numbers: List[Int], f: Some[def(Int) -> Bool]) -> Int:
     var count = 0
     for x in numbers:

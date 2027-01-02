@@ -17,7 +17,7 @@ struct Complex(Writable):
         self.real = real
         self.imag = imag
 
-    def write_to[T: Writer](self, mut writer: T):
+    def write_to(self, mut writer: Some[Writer]):
         """Writes the complex number to a writer."""
         if self.imag < 0:
             writer.write(self.real, self.imag, "i")

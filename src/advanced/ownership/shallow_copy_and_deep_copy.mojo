@@ -1,4 +1,4 @@
-# src/basic/copy/shallow_copy_and_deep_copy.mojo
+# src/advanced/ownership/shallow_copy_and_deep_copy.mojo
 from std.memory import ArcPointer
 
 

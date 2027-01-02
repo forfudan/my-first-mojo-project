@@ -1,4 +1,4 @@
-# src/basic/functions/count_if.py
+# src/advanced/function_arguments/count_if.py
 def count_if(numbers: list[int], f) -> int:
     count = 0
     for x in numbers:

@@ -1,4 +1,4 @@
-# src/basic/copy/copy_constructor_and_copy_method.mojo
+# src/basic/iteration/copy_constructor_and_copy_method.mojo
 struct Money(ImplicitlyCopyable, Movable):
     var amount: Int
 
