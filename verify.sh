@@ -171,6 +171,13 @@ SKIP=(
     # apply/calendar — module files (no main)
     "src/apply/calendar/calendar.mojo"
     "src/apply/calendar/month.mojo"
+    # extend/chinese_calendar — module files (no main), and a script that downloads a file
+    "src/extend/chinese_calendar/calendar.mojo"
+    "src/extend/chinese_calendar/chinese.mojo"
+    "src/extend/chinese_calendar/labels.mojo"
+    "src/extend/chinese_calendar/make_table.py"
+    "src/extend/chinese_calendar/month.mojo"
+    "src/extend/chinese_calendar/years.mojo"
     # apply/matrix — the package matmojo (no main)
     "src/apply/matrix/matmojo/__init__.mojo"
     "src/apply/matrix/matmojo/matrix.mojo"
