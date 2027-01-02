@@ -6,6 +6,6 @@ def main():
     print("a =", a)
     print("b =", b)
     print(
-        "a and b has the same address:",
+        "a and b have the same address:",
         Pointer(to=a) == Pointer(to=b),
     )
