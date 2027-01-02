@@ -55,7 +55,7 @@ EXPECT_FAIL=(
     "src/basic/docstring/docstring.mojo"
     # basic/enums
     "src/basic/enums/enum_has_no_value.mojo"
-    "src/basic/enums/generic_union_without_deinitable.mojo"
+    "src/advanced/generic/generic_union_without_deinitable.mojo"
     "src/basic/enums/triangle_exercise_start.mojo"
     "src/basic/enums/keyword_as_name.mojo"
     "src/basic/enums/non_exhaustive_enum.mojo"

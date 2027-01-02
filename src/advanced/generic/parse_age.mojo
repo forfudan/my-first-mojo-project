@@ -1,4 +1,4 @@
-# src/basic/enums/parse_age.mojo
+# src/advanced/generic/parse_age.mojo
 union Parsed[T: Copyable & Deinitable](Copyable):
     case ok(Self.T)
     case error(String)

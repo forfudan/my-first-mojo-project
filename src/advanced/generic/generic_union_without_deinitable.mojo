@@ -1,4 +1,4 @@
-# src/basic/enums/generic_union_without_deinitable.mojo
+# src/advanced/generic/generic_union_without_deinitable.mojo
 # This code will not compile
 union Parsed[T: Copyable](Copyable):
     case ok(Self.T)

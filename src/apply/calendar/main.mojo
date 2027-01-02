@@ -5,14 +5,9 @@ from argmojo import Argument, Command
 from calendar import Calendar
 
 
-def month_flag[name: StringLiteral](month: String) -> Argument:
-    """Returns a flag such as `--jan`, in the group "Month" of the help."""
-    return (
-        Argument(name, help="Print " + month + " only")
-        .long[name]()
-        .flag()
-        .group["Month"]()
-    )
+def month_flag(var flag: Argument) -> Argument:
+    """Makes an argument a flag in the group "Month" of the help."""
+    return flag^.flag().group["Month"]()
 
 
 def main() raises:
@@ -31,18 +26,42 @@ def main() raises:
     )
 
     # One flag for each month; at most one of them can be given
-    command.add_argument(month_flag["jan"]("January"))
-    command.add_argument(month_flag["feb"]("February"))
-    command.add_argument(month_flag["mar"]("March"))
-    command.add_argument(month_flag["apr"]("April"))
-    command.add_argument(month_flag["may"]("May"))
-    command.add_argument(month_flag["jun"]("June"))
-    command.add_argument(month_flag["jul"]("July"))
-    command.add_argument(month_flag["aug"]("August"))
-    command.add_argument(month_flag["sep"]("September"))
-    command.add_argument(month_flag["oct"]("October"))
-    command.add_argument(month_flag["nov"]("November"))
-    command.add_argument(month_flag["dec"]("December"))
+    command.add_argument(
+        month_flag(Argument("jan", help="Print January only").long["jan"]())
+    )
+    command.add_argument(
+        month_flag(Argument("feb", help="Print February only").long["feb"]())
+    )
+    command.add_argument(
+        month_flag(Argument("mar", help="Print March only").long["mar"]())
+    )
+    command.add_argument(
+        month_flag(Argument("apr", help="Print April only").long["apr"]())
+    )
+    command.add_argument(
+        month_flag(Argument("may", help="Print May only").long["may"]())
+    )
+    command.add_argument(
+        month_flag(Argument("jun", help="Print June only").long["jun"]())
+    )
+    command.add_argument(
+        month_flag(Argument("jul", help="Print July only").long["jul"]())
+    )
+    command.add_argument(
+        month_flag(Argument("aug", help="Print August only").long["aug"]())
+    )
+    command.add_argument(
+        month_flag(Argument("sep", help="Print September only").long["sep"]())
+    )
+    command.add_argument(
+        month_flag(Argument("oct", help="Print October only").long["oct"]())
+    )
+    command.add_argument(
+        month_flag(Argument("nov", help="Print November only").long["nov"]())
+    )
+    command.add_argument(
+        month_flag(Argument("dec", help="Print December only").long["dec"]())
+    )
     var months: List[String] = [
         "jan", "feb", "mar", "apr", "may", "jun",
         "jul", "aug", "sep", "oct", "nov", "dec",
