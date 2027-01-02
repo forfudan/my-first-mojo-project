@@ -126,6 +126,8 @@ EXPECT_FAIL=(
     # move — Python code pasted into Mojo unchanged, on purpose
     "src/move/sort_from_py.mojo"
     "src/move/triangle_from_py.mojo"
+    # apply/weiqi — a struct is not copied by "="
+    "src/apply/weiqi/second_name_wrong.mojo"
 )
 
 # ── Expected warnings ────────────────────────────────────────────────
@@ -172,6 +174,12 @@ SKIP=(
     # apply/matrix — the package matmojo (no main)
     "src/apply/matrix/matmojo/__init__.mojo"
     "src/apply/matrix/matmojo/matrix.mojo"
+    # apply/weiqi — module files (no main), and programs that wait for input
+    "src/apply/weiqi/board.mojo"
+    "src/apply/weiqi/game.mojo"
+    "src/apply/weiqi/main.mojo"
+    "src/apply/weiqi/save_exercise.mojo"
+    "src/apply/weiqi/undo_exercise.mojo"
     # apply/snake — interactive game
     "src/apply/snake/board.mojo"
     "src/apply/snake/game.mojo"
