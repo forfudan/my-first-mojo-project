@@ -56,9 +56,12 @@ EXPECT_FAIL=(
     # basic/enums
     "src/basic/enums/enum_has_no_value.mojo"
     "src/basic/enums/generic_union_without_deinitable.mojo"
+    "src/basic/enums/triangle_exercise_start.mojo"
     "src/basic/enums/keyword_as_name.mojo"
     "src/basic/enums/non_exhaustive_enum.mojo"
     "src/basic/enums/union_without_traits.mojo"
+    # advanced/generic
+    "src/advanced/generic/stack_wrong_type.mojo"
     # basic/files — writes to a file opened with "r", an error with ASSERT=all
     "src/basic/files/lost_text.mojo"
     # basic/errors
