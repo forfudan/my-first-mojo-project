@@ -10,6 +10,7 @@
 
 # Mojo temp files
 __mojocache__
+__pycache__
 *.so
 dist
 kgen*
