@@ -5,9 +5,9 @@ from argmojo import Argument, Command
 from calendar import Calendar
 
 
-def month_flag(var flag: Argument) -> Argument:
+def month_flag(var argument: Argument) -> Argument:
     """Makes an argument a flag in the group "Month" of the help."""
-    return flag^.flag().group["Month"]()
+    return argument^.flag().group["Month"]()
 
 
 def main() raises:

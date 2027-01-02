@@ -10,9 +10,12 @@ def main() raises:
     for year in range(1583, 2401):
         for month in range(1, 13):
             var expected = py_calendar.monthrange(year, month)
-            if first_weekday(year, month) != Int(
-                py=expected[0]
-            ) or days_in_month(year, month) != Int(py=expected[1]):
+            var weekday = Int(py=expected[0])
+            var days = Int(py=expected[1])
+            if (
+                first_weekday(year, month) != weekday
+                or days_in_month(year, month) != days
+            ):
                 print("Different:", year, month)
                 errors += 1
     print("Differences:", errors)
