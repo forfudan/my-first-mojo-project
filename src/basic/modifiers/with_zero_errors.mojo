@@ -1,4 +1,5 @@
-# src/basic/functions/with_zero.mojo
+# src/basic/modifiers/with_zero_errors.mojo
+# This code will not compile
 def with_zero(var numbers: List[Int]) -> List[Int]:
     numbers.append(0)
     return numbers^
@@ -6,7 +7,5 @@ def with_zero(var numbers: List[Int]) -> List[Int]:
 
 def main():
     var a: List[Int] = [1, 2, 3]
-    var b = with_zero(a.copy())  # Give a copy and keep `a`
+    var b = with_zero(a)
     print(a, b)
-    var c = with_zero(a^)  # Give `a` away
-    print(c)

@@ -1,4 +1,4 @@
-# src/basic/functions/longest_word.mojo
+# src/basic/modifiers/longest_word.mojo
 def longest(imm words: List[String]) -> String:
     var result = ""
     for word in words:
@@ -8,6 +8,6 @@ def longest(imm words: List[String]) -> String:
 
 
 def main():
-    var words: List[String] = ["Mojo", "Miji", "is", "interesting"]
-    print(longest(words))
-    print(words)
+    var a: List[String] = ["Mojo", "Miji", "is", "interesting"]
+    print(longest(a))
+    print(a)

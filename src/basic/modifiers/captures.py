@@ -1,4 +1,4 @@
-# src/basic/functions/captures.py
+# src/basic/modifiers/captures.py
 def main():
     k = 1
     calls = 0

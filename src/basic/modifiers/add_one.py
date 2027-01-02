@@ -1,4 +1,4 @@
-# src/basic/functions/add_one.py
+# src/basic/modifiers/add_one.py
 def add_one(numbers: list[int]):
     for i in range(len(numbers)):
         numbers[i] += 1

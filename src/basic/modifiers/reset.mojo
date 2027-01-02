@@ -1,4 +1,4 @@
-# src/basic/functions/reset.mojo
+# src/basic/modifiers/reset.mojo
 def reset(mut numbers: List[Int]):
     numbers = [0]
 

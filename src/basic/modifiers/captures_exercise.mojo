@@ -1,4 +1,4 @@
-# src/basic/functions/captures_exercise.mojo
+# src/basic/modifiers/captures_exercise.mojo
 def main():
     var price = 10
     var total = 0

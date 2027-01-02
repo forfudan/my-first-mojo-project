@@ -1,4 +1,4 @@
-# src/basic/functions/add_total_errors.mojo
+# src/basic/modifiers/add_total_errors.mojo
 # This code will not compile
 def add_total(numbers: List[Int]):
     var total = 0

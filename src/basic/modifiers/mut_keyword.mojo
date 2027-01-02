@@ -1,4 +1,4 @@
-# src/basic/functions/mut_keyword.mojo
+# src/basic/modifiers/mut_keyword.mojo
 from std.memory import Pointer
 
 

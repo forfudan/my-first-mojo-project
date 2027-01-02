@@ -1,4 +1,4 @@
-# src/basic/functions/modifiers_exercise.mojo
+# src/basic/modifiers/modifiers_exercise.mojo
 def largest(imm numbers: List[Int]) -> Int:
     var result = numbers[0]
     for x in numbers:

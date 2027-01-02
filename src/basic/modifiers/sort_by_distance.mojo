@@ -1,4 +1,4 @@
-# src/basic/functions/sort_by_distance.mojo
+# src/basic/modifiers/sort_by_distance.mojo
 def main():
     var numbers: List[Int] = [3, 14, 15, 9]
     var target = 10

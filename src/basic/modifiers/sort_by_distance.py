@@ -1,4 +1,4 @@
-# src/basic/functions/sort_by_distance.py
+# src/basic/modifiers/sort_by_distance.py
 def main():
     numbers = [3, 14, 15, 9]
     target = 10

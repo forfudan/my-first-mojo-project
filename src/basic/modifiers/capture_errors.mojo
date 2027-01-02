@@ -1,4 +1,4 @@
-# src/basic/functions/capture_errors.mojo
+# src/basic/modifiers/capture_errors.mojo
 # This code will not compile
 def main():
     var numbers: List[Int] = [3, 14, 15, 9]

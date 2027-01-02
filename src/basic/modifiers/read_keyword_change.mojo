@@ -1,4 +1,4 @@
-# src/basic/functions/read_keyword_change.mojo
+# src/basic/modifiers/read_keyword_change.mojo
 # This code will not compile
 def changeit(imm some: List[Int]) -> List[Int]:
     some[0] = 100

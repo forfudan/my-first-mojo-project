@@ -1,4 +1,4 @@
-# src/basic/functions/reset.py
+# src/basic/modifiers/reset.py
 def reset(numbers: list[int]):
     numbers = [0]
 

@@ -1,4 +1,4 @@
-# src/basic/functions/captures.mojo
+# src/basic/modifiers/captures.mojo
 def main():
     var k = 1
     var calls = 0

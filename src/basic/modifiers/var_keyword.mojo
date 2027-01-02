@@ -1,4 +1,4 @@
-# src/basic/functions/var_keyword.mojo
+# src/basic/modifiers/var_keyword.mojo
 from std.memory import Pointer
 
 
